@@ -1,6 +1,9 @@
+import { FfmpegExecuter } from "./commands/ffmpeg/ffmpeg.executer";
+import { ConsoleLogger } from "./out/console-logger/console-logger";
+
 export class App {
-	run() {
-		console.log('Done')
+	async run() {
+		new FfmpegExecuter(ConsoleLogger.getInstance()).execute()
 	}
 }
 

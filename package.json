@@ -10,7 +10,11 @@
 		"test": "echo \"Error: no test specified\" && exit 1"
 	},
 	"dependencies": {
+		"@ffmpeg-installer/ffmpeg": "^1.1.0",
 		"@types/inquirer": "^9.0.10",
 		"inquirer": "^14.0.2"
+	},
+	"devDependencies": {
+		"@types/node": "^26.0.0"
 	}
 }
